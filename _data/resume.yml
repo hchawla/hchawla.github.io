@@ -73,6 +73,10 @@ projects:
     url: https://clawhub.ai/hchawla/homebase
     where: ClawHub
     description: An open-source agent skill that keeps a family's calendar, briefings, meals, school email and errands in one place.
+  - name: Threat research on F5 Labs
+    url: /research/
+    where: F5 Labs, 2019 – 2020
+    description: Monthly reports on the vulnerabilities, exploits and malware driving attack campaigns, and an analysis of a Golang malware that spread through multiple exploits to mine Monero.
 education:
   - school: Georgia Institute of Technology
     detail: MS, Information Security | GPA 3.8

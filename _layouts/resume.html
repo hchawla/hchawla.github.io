@@ -47,7 +47,7 @@ layout: default
 <h2>Projects</h2>
 {%- for p in r.projects %}
 <div class="project">
-  <div class="row"><a class="project-name" href="{{ p.url }}">{{ p.name }}</a><span class="dates">{{ p.where }}</span></div>
+  <div class="row"><a class="project-name" href="{{ p.url | relative_url }}">{{ p.name }}</a><span class="dates">{{ p.where }}</span></div>
   <p>{{ p.description }}</p>
 </div>
 {%- endfor %}
@@ -61,5 +61,6 @@ layout: default
 <div class="row"><span>{{ c }}</span></div>
 {%- endfor %}
 
+<a class="cta" href="{{ '/research/' | relative_url }}">Read my F5 Labs research →</a>
 <a class="cta" href="{{ '/ctf/' | relative_url }}">Read my CTF and wargame write-ups →</a>
 </div>
