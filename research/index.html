@@ -1,0 +1,15 @@
+---
+layout: default
+title: Research at F5 Labs
+description: Threat research Harsh Chawla published on F5 Labs while a security researcher at F5 Networks.
+---
+<div class="page-head">
+  <h1>{{ page.title }}</h1>
+  <div class="lede">Threat research I published on F5 Labs as a security researcher at F5 Networks: monthly reports on the vulnerabilities, exploits and malware behind attack campaigns, and a malware analysis. Each link opens the article on F5 Labs.</div>
+</div>
+<ul class="post-list">
+  {%- for a in site.data.f5_labs %}
+  <li><span><a href="{{ a.url }}">{{ a.title | escape }}</a>{% if a.with %}<span class="with"> with {{ a.with }}</span>{% endif %}</span><span class="dates">{{ a.date | date: "%b %-d, %Y" }}</span></li>
+  {%- endfor %}
+</ul>
+<a class="cta" href="https://www.f5.com/labs/authors/harsh-chawla">My author page on F5 Labs →</a>

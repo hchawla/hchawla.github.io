@@ -53,8 +53,9 @@ experience:
     roles:
       - title: Senior Security Researcher
         bullets:
-          - Found F5 product vulnerabilities through reverse engineering and code review; published research on F5 Labs.
+          - Found F5 product vulnerabilities through reverse engineering and code review.
           - Analyzed vendor patches, ran honeypots to track attackers, and wrote signatures for emerging threats.
+          - Wrote F5 Labs' monthly attack campaign reports and co-authored a Golang cryptomining malware analysis.
   - company: PricewaterhouseCoopers (PwC)
     location: Atlanta, GA
     dates: 2016 – 2018
