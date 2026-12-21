@@ -53,8 +53,9 @@ experience:
     roles:
       - title: Senior Security Researcher
         bullets:
-          - Found F5 product vulnerabilities through reverse engineering and code review; published research on F5 Labs.
+          - Found F5 product vulnerabilities through reverse engineering and code review.
           - Analyzed vendor patches, ran honeypots to track attackers, and wrote signatures for emerging threats.
+          - Wrote F5 Labs' monthly attack campaign reports and co-authored a Golang cryptomining malware analysis.
   - company: PricewaterhouseCoopers (PwC)
     location: Atlanta, GA
     dates: 2016 – 2018
@@ -73,10 +74,6 @@ projects:
     url: https://clawhub.ai/hchawla/homebase
     where: ClawHub
     description: An open-source agent skill that keeps a family's calendar, briefings, meals, school email and errands in one place.
-  - name: Threat research on F5 Labs
-    url: /research/
-    where: F5 Labs, 2019 – 2020
-    description: Monthly reports on the vulnerabilities, exploits and malware driving attack campaigns, and an analysis of a Golang malware that spread through multiple exploits to mine Monero.
 education:
   - school: Georgia Institute of Technology
     detail: MS, Information Security | GPA 3.8
